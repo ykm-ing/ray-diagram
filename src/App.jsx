@@ -146,6 +146,18 @@ const t = {
         ans: 2,
         hint: "Every part of the lens refractor converges light from the object to build the entire image. Think about the total number of light rays passing through.",
         explain: "Light rays from every point of the candle still pass through the uncovered lower half of the lens to form a complete image. However, since half of the light is blocked, the image becomes dimmer (less bright)."
+      },
+      q4: {
+        q: "When using a convex lens as a magnifying glass, which of the following describes the correct position of the object and the nature of the image formed?",
+        opts: [
+          "Object placed beyond 2F; Image is real and inverted.",
+          "Object placed between F and 2F; Image is real and magnified.",
+          "Object placed within focal length (u < f); Image is virtual and erect.",
+          "Object placed at F; Image is virtual and diminished."
+        ],
+        ans: 2,
+        hint: "A magnifying glass must produce an erect and magnified image that can be seen by the eye.",
+        explain: "To act as a magnifying glass, the object must be placed within the focal length (u < f) of a convex lens. This produces a virtual, erect, and magnified image on the same side as the object."
       }
     },
     consolidationSec: {
@@ -296,6 +308,18 @@ const t = {
         ans: 2,
         hint: "透鏡的每一個部分都將光線匯聚以形成完整的像。考慮通過透鏡的總光線量變化。",
         explain: "來自蠟燭各點的光線依然能通過透鏡未被遮擋的下半部折射並會聚，形成完整的像。但因為通過的光線總量減少了一半，成像的亮度會相應減弱。"
+      },
+      q4: {
+        q: "當使用凸透鏡作為放大鏡時，下列哪項描述了正確的物體位置及所得像的性質？",
+        opts: [
+          "物體置於 2F 以外；像為實像及倒立。",
+          "物體置於 F 與 2F 之間；像為實像及放大。",
+          "物體置於焦距以內 (u < f)；像為虛像及正立。",
+          "物體置於 F 處；像為虛像及縮小。"
+        ],
+        ans: 2,
+        hint: "放大鏡必須產生一個能被眼睛觀察到的正立且放大的像。",
+        explain: "要作為放大鏡使用，物體必須置於凸透鏡的焦距以內 (u < f)。這會產生一個與物體同側的正立、放大虛像。"
       }
     },
     consolidationSec: {
@@ -1520,7 +1544,7 @@ export default function App() {
 
               {/* Questions Loop */}
               <div className="space-y-8">
-                {[activeTrans.exerciseSec.q1, activeTrans.exerciseSec.q2, activeTrans.exerciseSec.q3].map((qObj, idx) => {
+                {[activeTrans.exerciseSec.q1, activeTrans.exerciseSec.q2, activeTrans.exerciseSec.q3, activeTrans.exerciseSec.q4].map((qObj, idx) => {
                   const qId = `q${idx + 1}`;
                   const isSubmitted = submitted[qId];
                   const chosenOpt = userAnswers[qId];
